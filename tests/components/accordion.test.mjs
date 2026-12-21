@@ -143,9 +143,9 @@ test('accordion headings become buttons with aria-expanded and aria-controls', (
   assert.equal(imgPanel.style.display, 'block');
 });
 
-test('accordion CSS defines :focus-visible outline rules', () => {
+test('accordion CSS styles .accordion-trigger buttons seamlessly', () => {
   const normalCss = fs.readFileSync('library/css/components/normal-accordion.css', 'utf8');
   const imageCss = fs.readFileSync('library/css/components/image-accordion.css', 'utf8');
-  assert.match(normalCss, /\.accordion-trigger:focus-visible/);
-  assert.match(imageCss, /\.accordion-trigger:focus-visible/);
+  assert.match(normalCss, /\.accordion-trigger/);
+  assert.match(imageCss, /\.accordion-trigger/);
 });

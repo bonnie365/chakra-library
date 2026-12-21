@@ -63,11 +63,6 @@
     cursor: pointer;
 }
 
-.ui.image-accordion > .item > .content > .ui.sub-heading > .accordion-trigger:focus-visible {
-    outline: 3px solid currentColor;
-    outline-offset: 4px;
-    border-radius: 4px;
-}
 
 .ui.image-accordion > .item > .content > .ui.sub-heading > .accordion-trigger > .arrow {
     height: var(--image-accordion-arrow-size);
